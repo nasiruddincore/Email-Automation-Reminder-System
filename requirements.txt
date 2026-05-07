@@ -1,0 +1,5 @@
+pandas
+schedule
+python-dotenv
+fastapi
+uvicorn
